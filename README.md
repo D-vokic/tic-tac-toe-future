@@ -17,7 +17,7 @@ This project is a modern, responsive ##Tic-Tac-Toe game##, featuring:
 
 ## Demo
 
-Ready to test-drive the project? The demo is just [one click]() away!
+Ready to test-drive the project? The demo is just [one click](https://tic-tac-toe-future.netlify.app/) away!
 
 ---
 
@@ -256,7 +256,7 @@ and to all developers who inspire clean code and creative UI design.
 
 ## Links
 
-- **Live Demo:** [Tic-Tac-Toe Future]()
+- **Live Demo:** [Tic-Tac-Toe Future](https://tic-tac-toe-future.netlify.app/)
 - **Repository:** [GitHub Repo](https://github.com/D-vokic/tic-tac-toe-future)
 
 ---
