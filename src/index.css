@@ -1,0 +1,165 @@
+@import url("https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&family=Roboto+Mono:wght@400;700&display=swap");
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-family: "Roboto Mono", monospace;
+  line-height: 1.5;
+  color: #c9d6ff;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: radial-gradient(circle at center, #0d0d0d, #020b1b 90%);
+  background-attachment: fixed;
+  color: #c9d6ff;
+  min-height: 100vh;
+}
+
+header {
+  text-align: center;
+}
+
+header img {
+  width: 8rem;
+  object-fit: contain;
+  margin: 3rem auto 1rem auto;
+  filter: drop-shadow(0 0 15px rgba(0, 204, 255, 0.8));
+}
+
+h1 {
+  font-family: "Orbitron", sans-serif;
+  font-size: 3rem;
+  margin: 0 auto 3rem auto;
+  color: #00ccff;
+  text-shadow: 0 0 10px #00ccff, 0 0 25px #008cff;
+  letter-spacing: 2px;
+}
+
+#game-container {
+  max-width: 45rem;
+  margin: 3rem auto;
+  padding: 2rem;
+  border-radius: 10px;
+  background: linear-gradient(145deg, #101820, #060a12);
+  box-shadow: 0 0 25px rgba(0, 204, 255, 0.2),
+    inset 0 0 10px rgba(0, 204, 255, 0.1);
+  border: 1px solid rgba(0, 204, 255, 0.4);
+  position: relative;
+}
+
+#log {
+  max-width: 20rem;
+  color: #7ddfff;
+  list-style: none;
+  margin: 2rem auto;
+  padding: 0;
+  text-align: center;
+}
+
+#log li {
+  border-radius: 4px;
+  animation: slide-in-from-left 1s cubic-bezier(0.075, 0.82, 0.165, 1) forwards;
+  margin: 0.75rem;
+  background: rgba(0, 204, 255, 0.1);
+  border: 1px solid rgba(0, 204, 255, 0.3);
+  backdrop-filter: blur(6px);
+}
+
+#log li.highlighted {
+  background-color: rgba(0, 204, 255, 0.8);
+  color: #0d0d0d;
+  font-weight: 700;
+}
+
+#game-hints {
+  text-align: center;
+  color: #7ddfff;
+}
+
+#game-hints h2 {
+  font-family: "Orbitron", sans-serif;
+  font-size: 2rem;
+  margin: 0;
+  text-shadow: 0 0 10px #00ccff;
+}
+
+#game-hints ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#game-hints button {
+  cursor: pointer;
+  border: 1px solid rgba(0, 204, 255, 0.5);
+  background: rgba(0, 204, 255, 0.1);
+  color: #00ccff;
+  font: inherit;
+  margin-top: 1.5rem;
+  padding: 0.5rem 1.5rem;
+  border-radius: 6px;
+  transition: all 0.2s ease-in-out;
+}
+
+#game-hints button:hover {
+  background: #00ccff;
+  color: #0d0d0d;
+  box-shadow: 0 0 10px #00ccff, 0 0 25px #008cff;
+}
+
+@keyframes slide-in-from-left {
+  0% {
+    opacity: 0;
+    transform: translateX(-30%);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes pulse-text {
+  0%,
+  100% {
+    color: #00ccff;
+  }
+  50% {
+    color: #7ddfff;
+  }
+}
+
+@keyframes pulse {
+  0% {
+    border-color: #00ccff;
+    box-shadow: 0 0 0 0 rgba(0, 204, 255, 0.5);
+  }
+  50% {
+    border-color: #008cff;
+    box-shadow: 0 0 0 0.5rem rgba(0, 204, 255, 0);
+  }
+  100% {
+    border-color: #00ccff;
+    box-shadow: 0 0 0 0 rgba(0, 204, 255, 0);
+  }
+}
+
+@keyframes pop-in {
+  0% {
+    transform: scale(0);
+    opacity: 0;
+  }
+  80% {
+    transform: scale(1.1);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+  }
+}
